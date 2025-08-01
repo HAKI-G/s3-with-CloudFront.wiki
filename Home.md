@@ -1,1 +1,1 @@
-Welcome to the s3-with-CloudFront wiki!
+<img width="1912" height="857" alt="{D06D59EC-9AB3-4B35-81E3-BBA2CEC3ADAB}" src="https://github.com/user-attachments/assets/4ebf3f19-7d31-4deb-9798-105e4cd9c68c" />
